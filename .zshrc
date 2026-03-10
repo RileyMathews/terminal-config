@@ -128,7 +128,7 @@ alias gpm="git branch --merged master | grep -v '^[ *]*master$' | xargs git bran
 alias dcup="docker-compose up --rm"
 alias dcbuild="docker-compose build"
 alias dcdown="docker-compose down"
-alias dcrun="docker-compsoe run --rm"
+alias dcrun="docker-compose run --rm"
 alias dcexec="docker-compose exec"
 
 # 
