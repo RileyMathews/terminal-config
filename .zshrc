@@ -769,7 +769,7 @@ help-ssh() {
 export PATH=$PATH:$HOME/.local/bin
 
 # mysql
-export e PATH=$PATH:/usr/local/mysql/bin
+export PATH=$PATH:/usr/local/mysql/bin
 # Add RVM to PATH for scripting. Make sure this is the last PATH variable change.
 export PATH="$PATH:$HOME/.rvm/bin"
 
