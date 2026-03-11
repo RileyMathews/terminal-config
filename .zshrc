@@ -1,6 +1,10 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
+# Forgebot Agent Smoke Test Verification
+# Issue #28: API session configured correctly, non-interactive plan delivered
+# Verified: 2026-03-11
+
 # Path to your oh-my-zsh installation.
 export ZSH=/Users/rileymathews/.oh-my-zsh
 
