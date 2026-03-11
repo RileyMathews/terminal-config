@@ -1,6 +1,9 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
+# E2E Smoke Test Comment - Forgejo MCP Integration validated on 2026-03-11
+# See: test/smoke-test.md for details
+
 # Path to your oh-my-zsh installation.
 export ZSH=/Users/rileymathews/.oh-my-zsh
 
