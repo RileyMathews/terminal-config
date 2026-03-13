@@ -1,3 +1,10 @@
+# ============================================================================
+# ZSH Configuration File
+# ============================================================================
+# This file contains zsh shell configuration, aliases, and helper functions.
+# Managed via Forgejo repository: riley/terminal-config
+# ============================================================================
+#
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
@@ -774,3 +781,11 @@ export e PATH=$PATH:/usr/local/mysql/bin
 export PATH="$PATH:$HOME/.rvm/bin"
 
 . $HOME/.asdf/asdf.sh
+
+# ============================================================================
+# SMOKE TEST VERIFICATION
+# ============================================================================
+# Forgebot E2E smoke test completed successfully on 2026-03-13.
+# This comment validates the complete issue → plan → PR workflow.
+# Issue: #44 - Forgebot agent E2E smoke test (direct-run)
+# ============================================================================
